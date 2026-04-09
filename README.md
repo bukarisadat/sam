@@ -1,0 +1,2 @@
+# sam
+islamic school
